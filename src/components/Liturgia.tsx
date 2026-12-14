@@ -24,7 +24,7 @@ export default function Liturgia() {
           {/* Coluna esquerda: cabeçalho + oração do dia */}
           <div>
             <Reveal>
-              <div className="flex items-center gap-3 text-[11px] font-bold tracking-[0.3em] text-gold uppercase">
+              <div className="flex items-center gap-3 text-[13px] font-bold tracking-[0.3em] text-gold uppercase">
                 <span className="h-px w-8 bg-gold/50" />
                 <span>Ano litúrgico</span>
               </div>
@@ -43,7 +43,7 @@ export default function Liturgia() {
 
             <Reveal delay={0.2}>
               <div className="mt-10 rounded-2xl border border-ink/10 bg-cream p-6">
-                <p className="text-[10px] font-bold tracking-[0.25em] text-gold uppercase">
+                <p className="text-[13px] font-bold tracking-[0.25em] text-gold uppercase">
                   As cores da missa
                 </p>
                 <ul className="mt-4 grid gap-x-6 gap-y-2.5 text-sm text-cocoa sm:grid-cols-2">
@@ -79,7 +79,7 @@ export default function Liturgia() {
                   ‹
                 </button>
                 <div className="text-center">
-                  <p className="text-[10px] font-bold tracking-[0.3em] text-goldlight uppercase">
+                  <p className="text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">
                     {DIAS_LONGO[data.getDay()]}
                   </p>
                   <p className="font-display text-xl font-medium">{formatarData(data)}</p>
@@ -101,35 +101,35 @@ export default function Liturgia() {
                     aria-hidden="true"
                   />
                   <div>
-                    <p className="text-[10px] font-bold tracking-[0.3em] text-goldlight uppercase">Cor litúrgica</p>
+                    <p className="text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">Cor litúrgica</p>
                     <p className="font-display text-2xl font-medium">{cor.nome}</p>
-                    <p className="text-xs text-cream/45">Tempo: {lit.tempo}</p>
+                    <p className="text-sm text-cream/45">Tempo: {lit.tempo}</p>
                   </div>
                 </div>
 
                 <p className="mt-7 leading-relaxed text-cream/70">{lit.descricao}</p>
                 {lit.semana && (
-                  <p className="mt-2 text-xs font-bold tracking-[0.25em] text-gold uppercase">{lit.semana}</p>
+                  <p className="mt-2 text-[13px] font-bold tracking-[0.25em] text-gold uppercase">{lit.semana}</p>
                 )}
 
                 <div className="mt-8 grid grid-cols-2 gap-3">
                   <div className="rounded-2xl bg-cream/[0.05] p-5">
-                    <p className="text-[10px] font-bold tracking-[0.25em] text-cream/40 uppercase">Ano litúrgico</p>
+                    <p className="text-[13px] font-bold tracking-[0.25em] text-cream/40 uppercase">Ano litúrgico</p>
                     <p className="mt-1 font-display text-4xl font-semibold text-goldlight italic">Ano {lit.ano}</p>
-                    <p className="mt-1 text-[11px] text-cream/40">
+                    <p className="mt-1 text-sm text-cream/40">
                       {lit.ano === "A" ? "Evangelho de Mateus" : lit.ano === "B" ? "Evangelho de Marcos" : "Evangelho de Lucas"}
                     </p>
                   </div>
                   <div className="rounded-2xl bg-cream/[0.05] p-5">
-                    <p className="text-[10px] font-bold tracking-[0.25em] text-cream/40 uppercase">Ciclo ferial</p>
+                    <p className="text-[13px] font-bold tracking-[0.25em] text-cream/40 uppercase">Ciclo ferial</p>
                     <p className="mt-1 font-display text-4xl font-semibold text-goldlight italic">{lit.ciclo}</p>
-                    <p className="mt-1 text-[11px] text-cream/40">Leituras dos dias de semana</p>
+                    <p className="mt-1 text-sm text-cream/40">Leituras dos dias de semana</p>
                   </div>
                 </div>
 
                 {lit.santo && (
                   <div className="mt-4 rounded-2xl border border-gold/30 bg-gold/[0.08] p-6">
-                    <div className="flex items-center gap-2 text-[10px] font-bold tracking-[0.3em] text-goldlight uppercase">
+                    <div className="flex items-center gap-2 text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">
                       <CalendarDays className="h-4 w-4" /> Santo do dia
                     </div>
                     <p className="mt-3 font-display text-2xl leading-snug font-medium text-balance">{lit.santo.nome}</p>

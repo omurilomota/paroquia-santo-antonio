@@ -60,8 +60,8 @@ function VelaAcesa({ nome, intencao, nova = false }: { nome: string; intencao: s
         <span className="absolute top-3 h-2 w-px bg-cocoa" />
         <span className="h-11 w-5 rounded-t-sm rounded-b-md bg-gradient-to-b from-parchment to-parchment/70 shadow-inner" />
       </div>
-      <p className="mt-3 text-[10px] font-bold tracking-[0.15em] text-cream/80 uppercase">{nome}</p>
-      <p className="mt-1 text-[11px] leading-snug text-cream/50">{intencao}</p>
+      <p className="mt-3 text-[13px] font-bold tracking-[0.15em] text-cream/80 uppercase">{nome}</p>
+      <p className="mt-1 text-sm leading-snug text-cream/50">{intencao}</p>
     </motion.div>
   );
 }
@@ -142,7 +142,7 @@ export default function Comunidade() {
                 <div>
                   <div className="flex items-center gap-2.5 text-goldlight">
                     <Flame className="h-5 w-5" strokeWidth={1.8} />
-                    <span className="text-[10px] font-bold tracking-[0.28em] uppercase">Gesto 1 · Acender vela</span>
+                    <span className="text-[13px] font-bold tracking-[0.28em] uppercase">Gesto 1 · Acender vela</span>
                   </div>
                   <h3 className="mt-3 font-display text-3xl leading-tight font-medium">
                     {velas.length} velas acesas neste mural
@@ -156,7 +156,7 @@ export default function Comunidade() {
 
               <button
                 onClick={() => abrir("vela")}
-                className="relative mt-6 inline-flex w-fit items-center gap-2.5 rounded-full bg-gold px-7 py-3.5 text-[11px] font-bold tracking-[0.18em] text-night uppercase transition-colors hover:bg-goldlight"
+                className="relative mt-6 inline-flex w-fit items-center gap-2.5 rounded-full bg-gold px-7 py-3.5 text-[13px] font-bold tracking-[0.18em] text-night uppercase transition-colors hover:bg-goldlight"
               >
                 <Flame className="h-4 w-4" /> Acender minha vela
               </button>
@@ -170,7 +170,7 @@ export default function Comunidade() {
                 </AnimatePresence>
               </div>
 
-              <p className="relative mt-6 border-t border-cream/10 pt-5 text-[10px] leading-relaxed tracking-[0.12em] text-cream/35 uppercase">
+              <p className="relative mt-6 border-t border-cream/10 pt-5 text-[13px] leading-relaxed tracking-[0.12em] text-cream/35 uppercase">
                 As velas deste mural são simbólicas e ficam salvas no seu dispositivo. Na matriz,
                 as velas de verdade ficam acesas junto ao altar durante todo o dia.
               </p>
@@ -182,7 +182,7 @@ export default function Comunidade() {
             <div className="flex h-full flex-col rounded-3xl bg-cream p-7 text-ink sm:p-9">
               <div className="flex items-center gap-2.5 text-gold">
                 <HandHeart className="h-5 w-5" strokeWidth={1.8} />
-                <span className="text-[10px] font-bold tracking-[0.28em] uppercase">Gesto 2 · Pedir oração</span>
+                <span className="text-[13px] font-bold tracking-[0.28em] uppercase">Gesto 2 · Pedir oração</span>
               </div>
               <h3 className="mt-3 font-display text-3xl leading-tight font-medium text-ink">
                 Pedidos desta semana
@@ -194,7 +194,7 @@ export default function Comunidade() {
 
               <button
                 onClick={() => abrir("pedido")}
-                className="mt-6 inline-flex w-fit items-center gap-2.5 rounded-full bg-ink px-7 py-3.5 text-[11px] font-bold tracking-[0.18em] text-cream uppercase transition-colors hover:bg-gold hover:text-night"
+                className="mt-6 inline-flex w-fit items-center gap-2.5 rounded-full bg-ink px-7 py-3.5 text-[13px] font-bold tracking-[0.18em] text-cream uppercase transition-colors hover:bg-gold hover:text-night"
               >
                 <HandHeart className="h-4 w-4" /> Deixar meu pedido
               </button>
@@ -212,10 +212,10 @@ export default function Comunidade() {
                       className="rounded-2xl border border-ink/10 bg-parchment p-5"
                     >
                       <div className="flex items-baseline justify-between gap-3">
-                        <p className="text-[10px] font-bold tracking-[0.2em] text-gold uppercase">
+                        <p className="text-[13px] font-bold tracking-[0.2em] text-gold uppercase">
                           {p.nome}
                         </p>
-                        <span className="text-[10px] tracking-[0.15em] text-cocoa/60 uppercase">{p.quando}</span>
+                        <span className="text-[13px] tracking-[0.15em] text-cocoa/60 uppercase">{p.quando}</span>
                       </div>
                       <p className="mt-2 text-sm leading-relaxed text-cocoa">{p.texto}</p>
                       {(() => {
@@ -225,7 +225,7 @@ export default function Comunidade() {
                             onClick={() => amem(p.id)}
                             disabled={jaRezou}
                             aria-pressed={jaRezou}
-                            className={`mt-4 inline-flex items-center gap-2 rounded-full border px-4 py-2 text-[10px] font-bold tracking-[0.15em] uppercase transition-all ${
+                            className={`mt-4 inline-flex items-center gap-2 rounded-full border px-4 py-2 text-[13px] font-bold tracking-[0.15em] uppercase transition-all ${
                               jaRezou
                                 ? "cursor-default border-gold bg-gold/15 text-gold"
                                 : "border-ink/15 bg-cream text-cocoa hover:-translate-y-0.5 hover:border-gold hover:bg-gold hover:text-night"
@@ -241,7 +241,7 @@ export default function Comunidade() {
                 </AnimatePresence>
               </ul>
 
-              <p className="mt-6 border-t border-ink/10 pt-5 text-[10px] leading-relaxed tracking-[0.12em] text-cocoa/60 uppercase">
+              <p className="mt-6 border-t border-ink/10 pt-5 text-[13px] leading-relaxed tracking-[0.12em] text-cocoa/60 uppercase">
                 Os pedidos ficam salvos no seu dispositivo · quem preferir pode pedir oração
                 em sigilo ao padre, no atendimento de quarta a sábado
               </p>
@@ -254,14 +254,14 @@ export default function Comunidade() {
           <div className="mt-6 rounded-3xl border border-cream/12 bg-cream/[0.04] p-7 sm:p-9">
             <div className="flex items-center gap-3 text-goldlight">
               <Megaphone className="h-5 w-5" strokeWidth={1.8} />
-              <span className="text-[10px] font-bold tracking-[0.28em] uppercase">Avisos da semana</span>
+              <span className="text-[13px] font-bold tracking-[0.28em] uppercase">Avisos da semana</span>
             </div>
             <div className="mt-6 grid gap-x-10 gap-y-6 md:grid-cols-2 lg:grid-cols-3">
               {AVISOS.map((a) => (
                 <div key={a.titulo} className="border-l-2 border-gold/40 pl-4">
                   <div className="flex flex-wrap items-center gap-2">
                     <p className="font-display text-lg leading-snug font-medium text-cream">{a.titulo}</p>
-                    <span className="rounded-full bg-gold/15 px-2.5 py-0.5 text-[9px] font-bold tracking-[0.15em] text-goldlight uppercase">
+                    <span className="rounded-full bg-gold/15 px-2.5 py-0.5 text-[13px] font-bold tracking-[0.15em] text-goldlight uppercase">
                       {a.tag}
                     </span>
                   </div>
@@ -269,7 +269,7 @@ export default function Comunidade() {
                 </div>
               ))}
             </div>
-            <p className="mt-7 border-t border-cream/10 pt-5 text-[10px] tracking-[0.15em] text-cream/35 uppercase">
+            <p className="mt-7 border-t border-cream/10 pt-5 text-[13px] tracking-[0.15em] text-cream/35 uppercase">
               Avisos também publicados pela PASCOM no Instagram e no Facebook da paróquia
             </p>
           </div>
@@ -311,7 +311,7 @@ export default function Comunidade() {
                     </span>
                   )}
                   <div>
-                    <p className={`text-[10px] font-bold tracking-[0.28em] uppercase ${modal === "vela" ? "text-goldlight" : "text-gold"}`}>
+                    <p className={`text-[13px] font-bold tracking-[0.28em] uppercase ${modal === "vela" ? "text-goldlight" : "text-gold"}`}>
                       {modal === "vela" ? "Acender uma vela" : "Pedido de oração"}
                     </p>
                     <h3 className="mt-2 font-display text-2xl leading-tight font-medium">
@@ -338,7 +338,7 @@ export default function Comunidade() {
 
               <div className="mt-6 space-y-4">
                 <label className="block">
-                  <span className={`text-[10px] font-bold tracking-[0.22em] uppercase ${modal === "vela" ? "text-cream/50" : "text-cocoa"}`}>
+                  <span className={`text-[13px] font-bold tracking-[0.22em] uppercase ${modal === "vela" ? "text-cream/50" : "text-cocoa"}`}>
                     Seu nome {modal === "vela" ? "(opcional)" : "(opcional — pode ser anônimo)"}
                   </span>
                   <input
@@ -349,7 +349,7 @@ export default function Comunidade() {
                   />
                 </label>
                 <label className="block">
-                  <span className={`text-[10px] font-bold tracking-[0.22em] uppercase ${modal === "vela" ? "text-cream/50" : "text-cocoa"}`}>
+                  <span className={`text-[13px] font-bold tracking-[0.22em] uppercase ${modal === "vela" ? "text-cream/50" : "text-cocoa"}`}>
                     {modal === "vela" ? "Intenção (curta)" : "Seu pedido"}
                   </span>
                   {modal === "vela" ? (
@@ -370,7 +370,7 @@ export default function Comunidade() {
                       className="mt-2 w-full resize-none rounded-2xl border border-ink/15 bg-parchment px-5 py-3.5 text-sm leading-relaxed focus:border-gold focus:outline-none"
                     />
                   )}
-                  <span className={`mt-1.5 block text-right text-[10px] tracking-wider ${modal === "vela" ? "text-cream/35" : "text-cocoa/60"}`}>
+                  <span className={`mt-1.5 block text-right text-[13px] tracking-wider ${modal === "vela" ? "text-cream/35" : "text-cocoa/60"}`}>
                     {texto.length}/{modal === "vela" ? 60 : 400}
                   </span>
                 </label>
@@ -379,7 +379,7 @@ export default function Comunidade() {
               <button
                 onClick={salvar}
                 disabled={!texto.trim()}
-                className={`mt-5 inline-flex w-full items-center justify-center gap-2.5 rounded-full py-4 text-[11px] font-bold tracking-[0.18em] uppercase transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${
+                className={`mt-5 inline-flex w-full items-center justify-center gap-2.5 rounded-full py-4 text-[13px] font-bold tracking-[0.18em] uppercase transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${
                   modal === "vela"
                     ? "bg-gold text-night hover:bg-goldlight"
                     : "bg-ink text-cream hover:bg-gold hover:text-night"

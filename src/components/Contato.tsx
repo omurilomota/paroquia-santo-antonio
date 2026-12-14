@@ -111,7 +111,7 @@ export default function Contato() {
                       <canal.icon className="h-4.5 w-4.5" strokeWidth={1.8} />
                     </span>
                     <span className="min-w-0">
-                      <span className="block text-[10px] font-bold tracking-[0.25em] text-goldlight uppercase">
+                      <span className="block text-[13px] font-bold tracking-[0.25em] text-goldlight uppercase">
                         {canal.titulo}
                       </span>
                       <span className="mt-1.5 block text-sm font-semibold break-words group-hover:underline">
@@ -128,7 +128,7 @@ export default function Contato() {
               <div className="mt-12 rounded-3xl border border-gold/30 bg-gold/[0.07] p-8">
                 <div className="flex items-center gap-3 text-goldlight">
                   <Clock className="h-4.5 w-4.5" strokeWidth={1.8} />
-                  <span className="text-[11px] font-bold tracking-[0.3em] uppercase">Atendimento</span>
+                  <span className="text-[13px] font-bold tracking-[0.3em] uppercase">Atendimento</span>
                 </div>
                 <p className="mt-3 font-display text-2xl font-medium italic">{PARISH.atendimento}</p>
                 <p className="mt-3 text-sm leading-relaxed text-cream/70">
@@ -140,13 +140,13 @@ export default function Contato() {
                     href={PARISH.whatsapp}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-2.5 rounded-full bg-gold px-7 py-3.5 text-[11px] font-bold tracking-[0.2em] text-night uppercase transition-colors hover:bg-goldlight"
+                    className="inline-flex items-center gap-2.5 rounded-full bg-gold px-7 py-3.5 text-[13px] font-bold tracking-[0.2em] text-night uppercase transition-colors hover:bg-goldlight"
                   >
                     <MessageCircle className="h-4 w-4" /> {PARISH.whatsappLabel}
                   </a>
                   <a
                     href={`mailto:${PARISH.email}`}
-                    className="inline-flex items-center gap-2.5 rounded-full border border-cream/25 px-7 py-3.5 text-[11px] font-bold tracking-[0.2em] uppercase transition-colors hover:border-gold hover:text-gold"
+                    className="inline-flex items-center gap-2.5 rounded-full border border-cream/25 px-7 py-3.5 text-[13px] font-bold tracking-[0.2em] uppercase transition-colors hover:border-gold hover:text-gold"
                   >
                     <Mail className="h-4 w-4" /> Escrever e-mail
                   </a>
@@ -173,7 +173,7 @@ export default function Contato() {
                   <p className="relative text-sm text-cream/55">
                     {PARISH.address} · {PARISH.city}/{PARISH.state}
                   </p>
-                  <p className="relative mt-4 rounded-full border border-cream/15 px-4 py-1.5 text-[10px] font-bold tracking-[0.18em] text-cream/40 uppercase">
+                  <p className="relative mt-4 rounded-full border border-cream/15 px-4 py-1.5 text-[13px] font-bold tracking-[0.18em] text-cream/40 uppercase">
                     Endereço fictício · mapa ilustrativo
                   </p>
                 </div>
@@ -188,7 +188,7 @@ export default function Contato() {
                 onSubmit={enviar}
                 className="rounded-3xl border border-cream/12 bg-cream/[0.03] p-8 sm:p-10"
               >
-                <p className="text-[11px] font-bold tracking-[0.3em] text-goldlight uppercase">
+                <p className="text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">
                   Fale com a secretaria
                 </p>
                 <h3 className="mt-3 font-display text-3xl leading-tight font-medium">
@@ -201,7 +201,7 @@ export default function Contato() {
                 <div className="mt-7 space-y-4">
                   <div className="grid gap-4 sm:grid-cols-2">
                     <label className="block">
-                      <span className="text-[10px] font-bold tracking-[0.25em] text-cream/50 uppercase">Nome</span>
+                      <span className="text-[13px] font-bold tracking-[0.25em] text-cream/50 uppercase">Nome</span>
                       <input
                         required
                         value={form.nome}
@@ -211,7 +211,7 @@ export default function Contato() {
                       />
                     </label>
                     <label className="block">
-                      <span className="text-[10px] font-bold tracking-[0.25em] text-cream/50 uppercase">Telefone</span>
+                      <span className="text-[13px] font-bold tracking-[0.25em] text-cream/50 uppercase">Telefone</span>
                       <input
                         value={form.telefone}
                         onChange={(e) => setForm({ ...form, telefone: e.target.value })}
@@ -221,7 +221,7 @@ export default function Contato() {
                     </label>
                   </div>
                   <label className="block">
-                    <span className="text-[10px] font-bold tracking-[0.25em] text-cream/50 uppercase">Assunto</span>
+                    <span className="text-[13px] font-bold tracking-[0.25em] text-cream/50 uppercase">Assunto</span>
                     <select
                       value={form.assunto}
                       onChange={(e) => setForm({ ...form, assunto: e.target.value })}
@@ -235,7 +235,7 @@ export default function Contato() {
                     </select>
                   </label>
                   <label className="block">
-                    <span className="text-[10px] font-bold tracking-[0.25em] text-cream/50 uppercase">Mensagem</span>
+                    <span className="text-[13px] font-bold tracking-[0.25em] text-cream/50 uppercase">Mensagem</span>
                     <textarea
                       required
                       rows={4}
@@ -249,7 +249,7 @@ export default function Contato() {
 
                 <button
                   type="submit"
-                  className="mt-7 inline-flex w-full items-center justify-center gap-3 rounded-full bg-gold py-4 text-xs font-bold tracking-[0.2em] text-night uppercase transition-colors hover:bg-goldlight"
+                  className="mt-7 inline-flex w-full items-center justify-center gap-3 rounded-full bg-gold py-4 text-[13px] font-bold tracking-[0.2em] text-night uppercase transition-colors hover:bg-goldlight"
                 >
                   <Send className="h-4 w-4" /> Enviar pelo WhatsApp
                 </button>
@@ -258,7 +258,7 @@ export default function Contato() {
 
             <Reveal delay={0.16}>
               <div className="mt-10 rounded-3xl border border-cream/12 bg-cream/[0.03] p-8 sm:p-10">
-                <p className="text-[11px] font-bold tracking-[0.3em] text-goldlight uppercase">
+                <p className="text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">
                   Perguntas frequentes
                 </p>
                 <div className="mt-4">

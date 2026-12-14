@@ -60,7 +60,7 @@ export default function Galeria() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-night/90 via-night/10 to-transparent opacity-80 transition-opacity duration-500 group-hover:opacity-100" />
               <div className="absolute inset-x-0 bottom-0 p-4">
-                <p className="text-[9px] font-bold tracking-[0.25em] text-goldlight uppercase">{foto.categoria}</p>
+                <p className="text-[13px] font-bold tracking-[0.25em] text-goldlight uppercase">{foto.categoria}</p>
                 <p className="mt-1 font-display text-base leading-tight font-medium text-cream sm:text-lg">
                   {foto.titulo}
                 </p>

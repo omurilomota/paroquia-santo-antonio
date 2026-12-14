@@ -14,7 +14,7 @@ export default function Clero() {
           />
           <Reveal delay={0.2}>
             <div className="flex flex-wrap items-center gap-3">
-              <div className="flex items-center gap-3 rounded-full border border-ink/15 bg-cream px-5 py-3 text-xs font-bold tracking-widest text-cocoa uppercase">
+              <div className="flex items-center gap-3 rounded-full border border-ink/15 bg-cream px-5 py-3 text-[13px] font-bold tracking-widest text-cocoa uppercase">
                 <Clock className="h-4 w-4 text-gold" />
                 {PARISH.atendimento}
               </div>
@@ -22,7 +22,7 @@ export default function Clero() {
                 href={PARISH.whatsapp}
                 target="_blank"
                 rel="noreferrer"
-                className="flex items-center gap-3 rounded-full bg-ink px-5 py-3 text-xs font-bold tracking-widest text-cream uppercase transition-colors hover:bg-gold hover:text-night"
+                className="flex items-center gap-3 rounded-full bg-ink px-5 py-3 text-[13px] font-bold tracking-widest text-cream uppercase transition-colors hover:bg-gold hover:text-night"
               >
                 <Phone className="h-4 w-4" /> {PARISH.phones[1]}
               </a>
@@ -41,7 +41,7 @@ export default function Clero() {
                 <div className="relative mx-auto flex h-24 w-24 items-center justify-center rounded-full border-2 border-gold/50 bg-parchment">
                   <span className="font-display text-3xl font-semibold text-gold italic">{membro.iniciais}</span>
                 </div>
-                <p className="mt-6 text-[11px] font-bold tracking-[0.3em] text-gold uppercase">{membro.cargo}</p>
+                <p className="mt-6 text-[13px] font-bold tracking-[0.3em] text-gold uppercase">{membro.cargo}</p>
                 <h3 className="mt-3 font-display text-2xl leading-snug font-medium text-ink text-balance">
                   {membro.nome}
                 </h3>
@@ -55,7 +55,7 @@ export default function Clero() {
           <div className="mt-10 rounded-3xl bg-ink p-8 text-cream sm:p-10">
             <div className="flex flex-col items-start justify-between gap-8 lg:flex-row lg:items-center">
               <div className="max-w-xl">
-                <p className="text-[10px] font-bold tracking-[0.3em] text-goldlight uppercase">
+                <p className="text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">
                   Em comunhão com a {PARISH.diocese}
                 </p>
                 <p className="mt-2 font-display text-xl leading-snug italic sm:text-2xl">
@@ -65,7 +65,7 @@ export default function Clero() {
               </div>
               <a
                 href={`mailto:${PARISH.email}`}
-                className="inline-flex shrink-0 items-center gap-2.5 rounded-full border border-cream/25 px-7 py-3.5 text-[11px] font-bold tracking-[0.2em] uppercase transition-colors hover:border-gold hover:text-gold"
+                className="inline-flex max-w-full items-center gap-2.5 rounded-full border border-cream/25 px-4 py-3.5 text-[13px] font-bold tracking-[0.02em] uppercase [overflow-wrap:anywhere] transition-colors hover:border-gold hover:text-gold"
               >
                 <Mail className="h-4 w-4" /> {PARISH.email}
               </a>
@@ -79,7 +79,7 @@ export default function Clero() {
                 { rotulo: "Província", valor: PARISH.province },
               ].map((c) => (
                 <div key={c.rotulo}>
-                  <p className="text-[10px] font-bold tracking-[0.25em] text-cream/40 uppercase">{c.rotulo}</p>
+                  <p className="text-[13px] font-bold tracking-[0.25em] text-cream/40 uppercase">{c.rotulo}</p>
                   <p className="mt-1.5 text-sm leading-snug text-cream/75">{c.valor}</p>
                 </div>
               ))}

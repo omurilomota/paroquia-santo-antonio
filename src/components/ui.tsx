@@ -104,7 +104,7 @@ export function SectionHeading({
       <Reveal>
         <div
           className={cn(
-            "flex items-center gap-3 text-[11px] font-bold uppercase tracking-[0.3em]",
+            "flex items-center gap-3 text-[13px] font-bold uppercase tracking-[0.3em]",
             center && "justify-center",
             dark ? "text-goldlight" : "text-gold"
           )}
@@ -157,7 +157,7 @@ export function Tabs({
           key={t.id}
           onClick={() => onChange(t.id)}
           className={cn(
-            "rounded-full border px-5 py-2.5 text-[11px] font-bold tracking-widest uppercase transition-all duration-300",
+            "rounded-full border px-5 py-2.5 text-[13px] font-bold tracking-widest uppercase transition-all duration-300",
             active === t.id
               ? "border-transparent bg-gold text-night"
               : dark
@@ -287,16 +287,16 @@ export function Lightbox({
             <div className="mt-3 flex items-center gap-4">
               <button
                 onClick={() => onNavigate((index! - 1 + photos.length) % photos.length)}
-                className="rounded-full border border-cream/25 px-5 py-2 text-[11px] font-bold tracking-widest text-cream uppercase transition-colors hover:border-gold hover:text-gold"
+                className="rounded-full border border-cream/25 px-5 py-2 text-[13px] font-bold tracking-widest text-cream uppercase transition-colors hover:border-gold hover:text-gold"
               >
                 Anterior
               </button>
-              <span className="text-xs tracking-widest text-cream/40">
+              <span className="text-[13px] tracking-widest text-cream/40">
                 {index! + 1} / {photos.length}
               </span>
               <button
                 onClick={() => onNavigate((index! + 1) % photos.length)}
-                className="rounded-full border border-cream/25 px-5 py-2 text-[11px] font-bold tracking-widest text-cream uppercase transition-colors hover:border-gold hover:text-gold"
+                className="rounded-full border border-cream/25 px-5 py-2 text-[13px] font-bold tracking-widest text-cream uppercase transition-colors hover:border-gold hover:text-gold"
               >
                 Próxima
               </button>
@@ -317,13 +317,13 @@ export function ContactRow({ className }: { className?: string }) {
         href={PARISH.whatsapp}
         target="_blank"
         rel="noreferrer"
-        className="inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-[11px] font-bold tracking-widest text-night uppercase transition-colors hover:bg-goldlight"
+        className="inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-[13px] font-bold tracking-widest text-night uppercase transition-colors hover:bg-goldlight"
       >
         <MessageCircle className="h-4 w-4" /> WhatsApp
       </a>
       <a
         href={`mailto:${PARISH.email}`}
-        className="inline-flex items-center gap-2 rounded-full border border-cream/25 px-5 py-2.5 text-[11px] font-bold tracking-widest text-cream uppercase transition-colors hover:border-gold hover:text-gold"
+        className="inline-flex items-center gap-2 rounded-full border border-cream/25 px-5 py-2.5 text-[13px] font-bold tracking-widest text-cream uppercase transition-colors hover:border-gold hover:text-gold"
       >
         <Mail className="h-4 w-4" /> E-mail
       </a>
@@ -350,7 +350,7 @@ export function FloatingWhatsApp() {
       aria-label="Falar com a paróquia pelo WhatsApp"
     >
       <MessageCircle className="h-5 w-5" strokeWidth={2.2} />
-      <span className="hidden text-xs font-bold tracking-widest uppercase sm:inline">Fale conosco</span>
+      <span className="hidden text-[13px] font-bold tracking-widest uppercase sm:inline">Fale conosco</span>
     </motion.a>
   );
 }

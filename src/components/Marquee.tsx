@@ -19,7 +19,7 @@ export default function Marquee() {
             {linha.map((aviso, i) => (
               <span
                 key={`${copy}-${i}`}
-                className="flex items-center gap-6 pr-6 text-[11px] font-bold tracking-[0.15em] whitespace-nowrap text-night uppercase"
+                className="flex items-center gap-6 pr-6 text-[13px] font-bold tracking-[0.15em] whitespace-nowrap text-night uppercase"
               >
                 {aviso}
                 <Diamond className="h-2 w-2 shrink-0 opacity-60" />

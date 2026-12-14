@@ -16,7 +16,7 @@ function ScheduleCard({
       <div className="flex h-full flex-col rounded-3xl border border-cream/12 bg-cream/[0.04] p-8 backdrop-blur-sm transition-colors duration-500 hover:border-gold/40 sm:p-10">
         <div className="flex items-center gap-3 text-goldlight">
           <Sun className="h-5 w-5" strokeWidth={1.8} />
-          <span className="text-[11px] font-bold tracking-[0.3em] uppercase">{subtitle}</span>
+          <span className="text-[13px] font-bold tracking-[0.3em] uppercase">{subtitle}</span>
         </div>
         <h3 className="mt-4 font-display text-3xl font-medium text-cream sm:text-4xl">{title}</h3>
         <ul className="mt-8 flex-1 space-y-0">
@@ -63,7 +63,7 @@ export default function Horarios() {
               <div>
                 <div className="flex items-center gap-3">
                   <Clock className="h-5 w-5" strokeWidth={1.8} />
-                  <span className="text-[11px] font-bold tracking-[0.3em] uppercase">Atendimento</span>
+                  <span className="text-[13px] font-bold tracking-[0.3em] uppercase">Atendimento</span>
                 </div>
                 <h3 className="mt-4 font-display text-3xl font-medium sm:text-4xl">Secretaria Paroquial</h3>
                 <p className="mt-4 font-display text-2xl italic">Quarta a sábado, das 9h às 11h</p>
@@ -87,7 +87,7 @@ export default function Horarios() {
           <Reveal>
             <div className="flex items-center gap-3 text-goldlight">
               <Flame className="h-5 w-5" strokeWidth={1.8} />
-              <span className="text-[11px] font-bold tracking-[0.3em] uppercase">
+              <span className="text-[13px] font-bold tracking-[0.3em] uppercase">
                 Devoções e encontros na matriz
               </span>
               <span className="h-px flex-1 bg-goldlight/25" />
@@ -98,7 +98,7 @@ export default function Horarios() {
               <Reveal key={dev.titulo} delay={(i % 3) * 0.07}>
                 <article className="group h-full rounded-3xl border border-cream/12 bg-cream/[0.03] p-7 transition-all duration-500 hover:-translate-y-1.5 hover:border-gold/45 hover:bg-cream/[0.06]">
                   <h3 className="font-display text-2xl font-medium text-cream">{dev.titulo}</h3>
-                  <p className="mt-2 text-[11px] font-bold tracking-[0.2em] text-goldlight uppercase">{dev.horario}</p>
+                  <p className="mt-2 text-[13px] font-bold tracking-[0.2em] text-goldlight uppercase">{dev.horario}</p>
                   <p className="mt-3 text-sm leading-relaxed text-cream/55">{dev.texto}</p>
                 </article>
               </Reveal>
@@ -107,7 +107,7 @@ export default function Horarios() {
         </div>
 
         <Reveal delay={0.1}>
-          <p className="mt-12 text-center text-xs leading-relaxed tracking-[0.25em] text-cream/40 uppercase">
+          <p className="mt-12 text-center text-[13px] leading-relaxed tracking-[0.25em] text-cream/40 uppercase">
             Em dias de festa e na Semana Santa os horários podem mudar · confira a agenda paroquial
           </p>
         </Reveal>

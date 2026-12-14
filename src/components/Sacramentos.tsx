@@ -40,7 +40,7 @@ export default function Sacramentos() {
                 </span>
                 <span className="flex-1">
                   <span className="block font-display text-xl font-medium">{item.nome}</span>
-                  <span className={`block text-xs leading-snug ${ativo === i ? "text-night/70" : "text-cream/50"}`}>
+                  <span className={`block text-sm leading-snug ${ativo === i ? "text-night/70" : "text-cream/50"}`}>
                     {item.resumo}
                   </span>
                 </span>
@@ -66,14 +66,14 @@ export default function Sacramentos() {
                   <GrupoIcon name={s.icon} className="h-6 w-6" />
                 </span>
                 <div>
-                  <p className="text-[10px] font-bold tracking-[0.3em] text-goldlight uppercase">Sacramento</p>
+                  <p className="text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">Sacramento</p>
                   <h3 className="font-display text-3xl font-medium text-cream sm:text-4xl">{s.nome}</h3>
                 </div>
               </div>
 
               <p className="mt-6 leading-relaxed text-cream/70">{s.resumo}</p>
 
-              <p className="mt-8 text-[10px] font-bold tracking-[0.3em] text-goldlight uppercase">
+              <p className="mt-8 text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">
                 Passo a passo na paróquia
               </p>
               <ul className="mt-4 space-y-3">
@@ -93,12 +93,12 @@ export default function Sacramentos() {
               <div className="mt-8 flex items-start gap-3 rounded-2xl border border-gold/30 bg-gold/[0.07] p-5">
                 <FileText className="mt-0.5 h-4.5 w-4.5 shrink-0 text-goldlight" strokeWidth={1.8} />
                 <div>
-                  <p className="text-[10px] font-bold tracking-[0.25em] text-goldlight uppercase">Documentação</p>
+                  <p className="text-[13px] font-bold tracking-[0.25em] text-goldlight uppercase">Documentação</p>
                   <p className="mt-1.5 text-sm leading-relaxed text-cream/75">{s.documento}</p>
                 </div>
               </div>
 
-              <p className="mt-auto pt-6 text-xs leading-relaxed text-cream/40">
+              <p className="mt-auto pt-6 text-sm leading-relaxed text-cream/40">
                 Agendamentos e dúvidas na secretaria paroquial: quarta a sábado, das 9h às 11h.
               </p>
             </motion.div>
@@ -106,7 +106,7 @@ export default function Sacramentos() {
         </div>
 
         <Reveal delay={0.1}>
-          <p className="mt-12 text-center text-xs leading-relaxed tracking-[0.25em] text-cream/40 uppercase">
+          <p className="mt-12 text-center text-[13px] leading-relaxed tracking-[0.25em] text-cream/40 uppercase">
             O sacramento da ordem é celebrado na Diocese de Santa Clara · Ordem e Matrimônio são
             vocações de serviço
           </p>

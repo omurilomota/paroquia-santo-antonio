@@ -21,7 +21,7 @@ export default function QuickLinks() {
           <a
             key={a.href}
             href={a.href}
-            className="shrink-0 rounded-full border border-ink/15 bg-parchment px-4 py-2 text-[11px] font-bold tracking-widest text-cocoa uppercase transition-colors hover:border-gold hover:text-gold"
+            className="shrink-0 rounded-full border border-ink/15 bg-parchment px-4 py-2 text-[13px] font-bold tracking-widest text-cocoa uppercase transition-colors hover:border-gold hover:text-gold"
           >
             {a.label}
           </a>

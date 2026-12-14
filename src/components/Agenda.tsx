@@ -25,18 +25,18 @@ function EventoItem({ e }: { e: EventoAgenda }) {
         <p className="font-display text-lg leading-snug font-medium">{e.titulo}</p>
         <span
           className={cn(
-            "shrink-0 rounded-full px-2.5 py-1 text-[9px] font-bold tracking-[0.12em] whitespace-nowrap uppercase",
+            "shrink-0 rounded-full px-2.5 py-1 text-[13px] font-bold tracking-[0.12em] whitespace-nowrap uppercase",
             TIPO_ESTILO[e.tipo] ?? "bg-cream/12 text-cream"
           )}
         >
           {e.tipo}
         </span>
       </div>
-      <p className="mt-1.5 flex items-center gap-1.5 text-xs text-cream/50">
+      <p className="mt-1.5 flex items-center gap-1.5 text-sm text-cream/50">
         <MapPin className="h-3.5 w-3.5 shrink-0 text-gold/70" /> {e.local}
       </p>
       {e.hora !== "—" && (
-        <p className="mt-1 text-xs font-bold tracking-wider text-goldlight">{e.hora}</p>
+        <p className="mt-1 text-sm font-bold tracking-wider text-goldlight">{e.hora}</p>
       )}
     </li>
   );
@@ -110,7 +110,7 @@ export default function Agenda() {
                     </p>
                     <button
                       onClick={() => { setMes(hoje.getMonth()); setAno(hoje.getFullYear()); setSel(hoje); }}
-                      className="text-[10px] font-bold tracking-[0.25em] text-cocoa/70 uppercase transition-colors hover:text-gold"
+                      className="text-[13px] font-bold tracking-[0.25em] text-cocoa/70 uppercase transition-colors hover:text-gold"
                     >
                       Voltar para hoje
                     </button>
@@ -126,7 +126,7 @@ export default function Agenda() {
 
                 <div className="mt-6 grid grid-cols-7 gap-1 text-center sm:mt-7">
                   {DIAS_SEMANA.map((d) => (
-                    <span key={d} className="pb-2 text-[9px] font-bold tracking-[0.15em] text-cocoa/60 uppercase sm:text-[10px]">
+                    <span key={d} className="pb-2 text-[13px] font-bold tracking-[0.15em] text-cocoa/60 uppercase sm:text-[13px]">
                       {d}
                     </span>
                   ))}
@@ -172,7 +172,7 @@ export default function Agenda() {
                   })}
                 </div>
 
-                <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-ink/10 pt-4 text-[9px] font-bold tracking-[0.12em] text-cocoa/70 uppercase sm:text-[10px]">
+                <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-ink/10 pt-4 text-[13px] font-bold tracking-[0.12em] text-cocoa/70 uppercase sm:text-[13px]">
                   <span className="flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-gold/20 ring-1 ring-gold/50" /> dia com festa ou evento</span>
                   <span className="flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full bg-bordeaux" /> capela filial</span>
                   <span className="flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full bg-[#6a4a8f]" /> roxo</span>
@@ -187,10 +187,10 @@ export default function Agenda() {
             <Reveal delay={0.08}>
               <div className="rounded-3xl bg-ink p-6 text-cream sm:p-8">
                 <div className="flex flex-wrap items-baseline justify-between gap-3">
-                  <p className="text-[11px] font-bold tracking-[0.25em] text-goldlight uppercase">
+                  <p className="text-[13px] font-bold tracking-[0.25em] text-goldlight uppercase">
                     Destaques de {MESES[mes].toLowerCase()}
                   </p>
-                  <span className="text-[10px] tracking-[0.15em] text-cream/40 uppercase">
+                  <span className="text-[13px] tracking-[0.15em] text-cream/40 uppercase">
                     {destaques.length} dias com programação especial
                   </span>
                 </div>
@@ -207,13 +207,13 @@ export default function Agenda() {
                         )}
                       >
                         <span className="font-display text-xl leading-none font-semibold tabular-nums">{dia.getDate()}</span>
-                        <span className="text-[9px] font-bold tracking-[0.15em] uppercase">{DIAS_SEMANA[dia.getDay()]}</span>
+                        <span className="text-[13px] font-bold tracking-[0.15em] uppercase">{DIAS_SEMANA[dia.getDay()]}</span>
                       </button>
                       <ul className="flex-1 space-y-2">
                         {eventos.map((e, j) => (
                           <li key={j}>
                             <p className="font-display text-base leading-snug font-medium text-cream">{e.titulo}</p>
-                            <p className="text-xs text-cream/50">
+                            <p className="text-sm text-cream/50">
                               {e.hora !== "—" && <span className="font-semibold text-goldlight">{e.hora} · </span>}
                               {e.local}
                             </p>
@@ -228,7 +228,7 @@ export default function Agenda() {
                     </p>
                   )}
                 </div>
-                <p className="mt-6 border-t border-cream/10 pt-5 text-[10px] leading-relaxed tracking-[0.12em] text-cream/35 uppercase">
+                <p className="mt-6 border-t border-cream/10 pt-5 text-[13px] leading-relaxed tracking-[0.12em] text-cream/35 uppercase">
                   Datas confirmadas pela PASCOM nas redes oficiais · batizados, crisma e encontro
                   de noivos dependem de agendamento na secretaria
                 </p>
@@ -239,7 +239,7 @@ export default function Agenda() {
           {/* Coluna direita: dia selecionado */}
           <Reveal delay={0.12}>
             <div className="flex h-full flex-col rounded-3xl bg-night p-6 text-cream sm:p-8 lg:sticky lg:top-28 lg:self-start">
-              <p className="text-[10px] font-bold tracking-[0.3em] text-goldlight uppercase">
+              <p className="text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">
                 {sameDay(sel, hoje) ? "Hoje" : "Dia selecionado"}
               </p>
               <p className="mt-2 font-display text-3xl leading-tight font-medium">
@@ -250,19 +250,19 @@ export default function Agenda() {
                 <span className="h-9 w-9 shrink-0 rounded-lg border border-cream/15" style={{ backgroundColor: corSel.hex }} />
                 <div>
                   <p className="text-sm font-semibold">{litSel.tempo}</p>
-                  <p className="text-xs text-cream/50">Cor {corSel.nome.toLowerCase()} · Ano {litSel.ano} · Ciclo {litSel.ciclo}</p>
+                  <p className="text-sm text-cream/50">Cor {corSel.nome.toLowerCase()} · Ano {litSel.ano} · Ciclo {litSel.ciclo}</p>
                 </div>
               </div>
 
               {litSel.santo && (
                 <div className="mt-3 rounded-2xl border border-gold/30 bg-gold/[0.08] p-4">
-                  <p className="text-[10px] font-bold tracking-[0.25em] text-goldlight uppercase">Santo do dia</p>
+                  <p className="text-[13px] font-bold tracking-[0.25em] text-goldlight uppercase">Santo do dia</p>
                   <p className="mt-1.5 font-display text-lg leading-snug font-medium">{litSel.santo.nome}</p>
-                  {litSel.santo.nota && <p className="mt-1 text-xs text-cream/60">{litSel.santo.nota}</p>}
+                  {litSel.santo.nota && <p className="mt-1 text-sm text-cream/60">{litSel.santo.nota}</p>}
                 </div>
               )}
 
-              <p className="mt-6 text-[10px] font-bold tracking-[0.3em] text-goldlight uppercase">Programação</p>
+              <p className="mt-6 text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">Programação</p>
               <ul className="mt-3 flex-1 space-y-3">
                 {eventosSel.length ? (
                   eventosSel.map((e, i) => <EventoItem key={i} e={e} />)

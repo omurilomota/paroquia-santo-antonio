@@ -49,7 +49,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.9, delay: 0.15, ease: EASE }}
-          className="flex flex-wrap items-center gap-3 text-[10px] font-bold tracking-[0.35em] text-goldlight uppercase sm:text-[11px]"
+          className="flex flex-wrap items-center gap-3 text-[13px] font-bold tracking-[0.35em] text-goldlight uppercase sm:text-[13px]"
         >
           <span className="h-px w-10 bg-goldlight/60" />
           {PARISH.diocese} · {PARISH.region}
@@ -80,14 +80,14 @@ export default function Hero() {
             <div className="mt-6 flex flex-wrap gap-4">
               <a
                 href="#horarios"
-                className="group inline-flex items-center gap-3 rounded-full bg-gold px-7 py-4 text-xs font-bold tracking-[0.2em] text-night uppercase transition-all duration-300 hover:bg-goldlight"
+                className="group inline-flex items-center gap-3 rounded-full bg-gold px-7 py-4 text-[13px] font-bold tracking-[0.2em] text-night uppercase transition-all duration-300 hover:bg-goldlight"
               >
                 Horários das Missas
                 <ArrowDown className="h-4 w-4 transition-transform duration-300 group-hover:translate-y-1" />
               </a>
               <a
                 href="#agenda"
-                className="inline-flex items-center gap-3 rounded-full border border-cream/30 px-7 py-4 text-xs font-bold tracking-[0.2em] uppercase transition-all duration-300 hover:border-goldlight hover:text-goldlight"
+                className="inline-flex items-center gap-3 rounded-full border border-cream/30 px-7 py-4 text-[13px] font-bold tracking-[0.2em] uppercase transition-all duration-300 hover:border-goldlight hover:text-goldlight"
               >
                 Agenda Paroquial
               </a>
@@ -101,7 +101,7 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.9, ease: EASE }}
             className="w-full max-w-sm rounded-3xl border border-gold/35 bg-night/60 p-6 backdrop-blur-md"
           >
-            <div className="flex items-center gap-2.5 text-[10px] font-bold tracking-[0.3em] text-goldlight uppercase">
+            <div className="flex items-center gap-2.5 text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">
               <span className="relative flex h-2 w-2">
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-gold opacity-75" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-gold" />
@@ -120,11 +120,11 @@ export default function Hero() {
                   {contagem.map((c) => (
                     <div key={c.l} className="flex-1 rounded-xl bg-cream/[0.06] px-3 py-2.5 text-center">
                       <p className="font-display text-xl font-semibold text-cream tabular-nums">{String(c.v).padStart(2, "0")}</p>
-                      <p className="text-[9px] font-bold tracking-[0.2em] text-cream/45 uppercase">{c.l}</p>
+                      <p className="text-[13px] font-bold tracking-[0.2em] text-cream/45 uppercase">{c.l}</p>
                     </div>
                   ))}
                 </div>
-                <p className="mt-4 text-[10px] tracking-widest text-cream/35 uppercase">
+                <p className="mt-4 text-[13px] tracking-widest text-cream/35 uppercase">
                   Hoje é {formatarData(new Date())}
                 </p>
               </>
