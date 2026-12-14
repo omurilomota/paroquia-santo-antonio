@@ -51,7 +51,7 @@ export default function Capelas() {
                     key={f.id}
                     onClick={() => setFiltro(f.id)}
                     className={cn(
-                      "rounded-full border px-5 py-2.5 text-[11px] font-bold tracking-widest uppercase transition-all duration-300",
+                      "rounded-full border px-5 py-2.5 text-[13px] font-bold tracking-widest uppercase transition-all duration-300",
                       filtro === f.id
                         ? "border-ink bg-ink text-cream"
                         : "border-ink/20 text-cocoa hover:border-gold hover:text-gold"
@@ -87,7 +87,7 @@ export default function Capelas() {
                   </div>
                   <span
                     className={cn(
-                      "rounded-full px-3 py-1.5 text-[9px] font-bold tracking-[0.2em] uppercase",
+                      "rounded-full px-3 py-1.5 text-[13px] font-bold tracking-[0.2em] uppercase",
                       capela.area === "rural" ? "bg-bordeaux/10 text-bordeaux" : "bg-gold/15 text-gold"
                     )}
                   >
@@ -102,7 +102,7 @@ export default function Capelas() {
                   <MapPin className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold/70" />
                   {capela.endereco}
                 </p>
-                <p className="mt-3 inline-flex w-fit rounded-lg border border-gold/40 bg-gold/10 px-3 py-1.5 text-[11px] font-bold tracking-[0.15em] text-gold uppercase">
+                <p className="mt-3 inline-flex w-fit rounded-lg border border-gold/40 bg-gold/10 px-3 py-1.5 text-[13px] font-bold tracking-[0.15em] text-gold uppercase">
                   {capela.celebracao}
                 </p>
                 <p className="mt-4 flex-1 text-sm leading-relaxed text-cocoa">{capela.nota}</p>
@@ -110,7 +110,7 @@ export default function Capelas() {
                   href={`https://www.openstreetmap.org/search?query=${encodeURIComponent(`${capela.endereco}, Santa Clara do Vale SP`)}`}
                   target="_blank"
                   rel="noreferrer"
-                  className="mt-5 inline-flex items-center gap-2 border-t border-ink/10 pt-4 text-[10px] font-bold tracking-[0.25em] text-cocoa/70 uppercase transition-colors hover:text-gold"
+                  className="mt-5 inline-flex items-center gap-2 border-t border-ink/10 pt-4 text-[13px] font-bold tracking-[0.25em] text-cocoa/70 uppercase transition-colors hover:text-gold"
                 >
                   Ver no mapa →
                 </a>
@@ -126,7 +126,7 @@ export default function Capelas() {
         )}
 
         <Reveal delay={0.1}>
-          <p className="mt-10 text-center text-xs leading-relaxed tracking-[0.2em] text-cocoa/60 uppercase">
+          <p className="mt-10 text-center text-[13px] leading-relaxed tracking-[0.2em] text-cocoa/60 uppercase">
             Em dias de festa, os horários podem mudar · confirme nas redes sociais da PASCOM
           </p>
         </Reveal>

@@ -42,7 +42,7 @@ export default function Navbar() {
               </span>
               <span
                 className={cn(
-                  "block text-[10px] font-bold tracking-[0.28em] uppercase",
+                  "block text-[13px] font-bold tracking-[0.12em] uppercase",
                   scrolled ? "text-gold" : "text-goldlight"
                 )}
               >
@@ -51,12 +51,12 @@ export default function Navbar() {
             </span>
           </a>
 
-          <nav className="hidden items-center gap-3.5 xl:flex">
+          <nav className="hidden items-center gap-2 xl:flex">
             {NAV_LINKS.map((link) => (
               <a
                 key={link.href}
                 href={link.href}
-                className="group relative text-[11.5px] font-semibold tracking-wide opacity-80 transition-opacity hover:opacity-100"
+                className="group relative text-[13px] font-semibold whitespace-nowrap opacity-80 transition-opacity hover:opacity-100"
               >
                 {link.label}
                 <span className="absolute -bottom-1 left-0 h-px w-0 bg-gold transition-all duration-300 group-hover:w-full" />
@@ -67,7 +67,7 @@ export default function Navbar() {
               target="_blank"
               rel="noreferrer"
               className={cn(
-                "ml-2 rounded-full px-5 py-2.5 text-[11px] font-bold tracking-widest uppercase transition-all duration-300",
+                "ml-1 shrink-0 rounded-full px-4 py-2.5 text-[13px] font-bold tracking-widest whitespace-nowrap uppercase transition-all duration-300",
                 scrolled
                   ? "bg-ink text-cream hover:bg-gold hover:text-night"
                   : "bg-gold text-night hover:bg-goldlight"
@@ -129,7 +129,7 @@ export default function Navbar() {
                 </motion.a>
               ))}
             </nav>
-            <div className="shrink-0 px-8 pb-10 text-xs leading-relaxed tracking-widest text-cream/40 uppercase">
+            <div className="shrink-0 px-8 pb-10 text-[13px] leading-relaxed tracking-widest text-cream/40 uppercase">
               {PARISH.address} · {PARISH.city}/SP
               <br />
               {PARISH.phones.join(" · ")}

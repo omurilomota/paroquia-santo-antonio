@@ -25,11 +25,11 @@ export default function Historia() {
                       <span className="font-display text-5xl leading-none font-semibold text-gold sm:text-6xl">
                         {item.year}
                       </span>
-                      <span className="rounded-full bg-ink/5 px-3 py-1 text-[10px] font-bold tracking-[0.2em] text-cocoa uppercase">
+                      <span className="rounded-full bg-ink/5 px-3 py-1 text-[13px] font-bold tracking-[0.2em] text-cocoa uppercase">
                         {item.tag}
                       </span>
                     </div>
-                    <p className="mt-2 text-[11px] font-bold tracking-[0.25em] text-cocoa uppercase">{item.date}</p>
+                    <p className="mt-2 text-[13px] font-bold tracking-[0.25em] text-cocoa uppercase">{item.date}</p>
                     <h3 className="mt-2 font-display text-2xl font-medium text-ink">{item.title}</h3>
                     <p className="mt-2 max-w-xl leading-relaxed text-cocoa">{item.text}</p>
                   </article>
@@ -64,7 +64,7 @@ export default function Historia() {
                   className="aspect-[16/10] w-full object-cover"
                 />
                 <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-night/80 to-transparent p-5 pt-12">
-                  <p className="text-xs font-bold tracking-[0.2em] text-cream/90 uppercase">
+                  <p className="text-[13px] font-bold tracking-[0.2em] text-cream/90 uppercase">
                     Igreja Matriz · Rua das Palmeiras, 245 — Centro
                   </p>
                 </div>
@@ -81,7 +81,7 @@ export default function Historia() {
                 ].map((c) => (
                   <div key={c.rotulo} className="rounded-2xl border border-ink/10 bg-parchment p-5">
                     <c.icon className="h-5 w-5 text-gold" strokeWidth={1.8} />
-                    <p className="mt-3 text-[10px] font-bold tracking-[0.25em] text-cocoa/70 uppercase">{c.rotulo}</p>
+                    <p className="mt-3 text-[13px] font-bold tracking-[0.25em] text-cocoa/70 uppercase">{c.rotulo}</p>
                     <p className="mt-1 text-sm leading-snug font-semibold text-ink">{c.valor}</p>
                   </div>
                 ))}
@@ -90,7 +90,7 @@ export default function Historia() {
 
             <Reveal delay={0.1}>
               <div className="rounded-3xl bg-ink p-7 text-cream sm:p-8">
-                <p className="text-[11px] font-bold tracking-[0.25em] text-goldlight uppercase">
+                <p className="text-[13px] font-bold tracking-[0.25em] text-goldlight uppercase">
                   A paróquia em dados
                 </p>
                 <dl className="mt-5 grid grid-cols-2 gap-x-6 gap-y-5 sm:grid-cols-4">
@@ -103,7 +103,7 @@ export default function Historia() {
                     <div key={s.l}>
                       <dt className="sr-only">{s.l}</dt>
                       <dd className="font-display text-3xl font-semibold text-goldlight">{s.v}</dd>
-                      <dd className="mt-1 text-[10px] leading-relaxed tracking-[0.15em] text-cream/50 uppercase">{s.l}</dd>
+                      <dd className="mt-1 text-[13px] leading-relaxed tracking-[0.15em] text-cream/50 uppercase">{s.l}</dd>
                     </div>
                   ))}
                 </dl>
@@ -118,7 +118,7 @@ export default function Historia() {
 
             <Reveal delay={0.12}>
               <div>
-                <p className="text-[11px] font-bold tracking-[0.25em] text-gold uppercase">
+                <p className="text-[13px] font-bold tracking-[0.25em] text-gold uppercase">
                   Sobre Santa Clara do Vale
                 </p>
                 <div className="mt-4 grid gap-3 sm:grid-cols-2">
@@ -137,21 +137,21 @@ export default function Historia() {
         {/* Padres que serviram */}
         <Reveal delay={0.08}>
           <div className="mt-16 sm:mt-20">
-            <p className="text-[11px] font-bold tracking-[0.25em] text-gold uppercase">
+            <p className="text-[13px] font-bold tracking-[0.25em] text-gold uppercase">
               Padres e vigários que serviram nesta paróquia
             </p>
             <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {PADRES_HISTORICOS.map((p) => (
                 <article key={p.nome} className="rounded-2xl border border-ink/10 bg-parchment p-6">
                   <p className="font-display text-xl leading-snug font-medium text-ink">{p.nome}</p>
-                  <p className="mt-1 text-[10px] font-bold tracking-[0.2em] text-gold uppercase">
+                  <p className="mt-1 text-[13px] font-bold tracking-[0.2em] text-gold uppercase">
                     {p.funcao} · {p.periodo}
                   </p>
                   <p className="mt-2.5 text-sm leading-relaxed text-cocoa">{p.texto}</p>
                 </article>
               ))}
             </div>
-            <p className="mt-4 text-xs text-cocoa/60">
+            <p className="mt-4 text-sm text-cocoa/60">
               Relação em ordem cronológica aproximada, segundo os registros da comunidade.
             </p>
           </div>

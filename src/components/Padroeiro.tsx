@@ -34,14 +34,14 @@ export default function Padroeiro() {
                   />
                 </div>
               </div>
-              <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 rounded-full bg-gold px-6 py-2.5 text-[11px] font-bold tracking-[0.25em] whitespace-nowrap text-night uppercase shadow-lg">
+              <div className="absolute -bottom-5 left-1/2 -translate-x-1/2 rounded-full bg-gold px-6 py-2.5 text-[13px] font-bold tracking-[0.25em] whitespace-nowrap text-night uppercase shadow-lg">
                 Rogai por nós
               </div>
 
               <div className="mt-12 rounded-3xl border border-cream/12 bg-cream/[0.04] p-8">
                 <div className="flex items-center gap-2.5 text-goldlight">
                   <CalendarHeart className="h-4.5 w-4.5" strokeWidth={1.8} />
-                  <span className="text-[10px] font-bold tracking-[0.3em] uppercase">Semana Santa</span>
+                  <span className="text-[13px] font-bold tracking-[0.3em] uppercase">Semana Santa</span>
                 </div>
                 <ul className="mt-5 space-y-4">
                   {SEMANA_SANTA.map((d) => (
@@ -56,7 +56,7 @@ export default function Padroeiro() {
               <div className="mt-6 rounded-3xl border border-cream/12 bg-cream/[0.04] p-8">
                 <div className="flex items-center gap-2.5 text-goldlight">
                   <Flame className="h-4.5 w-4.5" strokeWidth={1.8} />
-                  <span className="text-[10px] font-bold tracking-[0.3em] uppercase">A Trezena, dia a dia</span>
+                  <span className="text-[13px] font-bold tracking-[0.3em] uppercase">A Trezena, dia a dia</span>
                 </div>
                 <ul className="mt-5 space-y-4">
                   <li className="border-l-2 border-gold/40 pl-4">
@@ -88,7 +88,7 @@ export default function Padroeiro() {
           {/* Texto */}
           <div>
             <Reveal>
-              <div className="flex items-center gap-3 text-[11px] font-bold tracking-[0.3em] text-goldlight uppercase">
+              <div className="flex items-center gap-3 text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">
                 <span className="h-px w-8 bg-goldlight/50" />
                 O Padroeiro
               </div>
@@ -127,7 +127,7 @@ export default function Padroeiro() {
                 <Reveal key={stat.valor} delay={0.1 + i * 0.06}>
                   <div className="h-full rounded-2xl border border-cream/12 bg-cream/[0.04] p-5 transition-colors duration-500 hover:border-gold/40">
                     <p className="font-display text-2xl font-semibold text-goldlight sm:text-3xl">{stat.valor}</p>
-                    <p className="mt-2 text-[11px] leading-relaxed text-cream/55">{stat.legenda}</p>
+                    <p className="mt-2 text-sm leading-relaxed text-cream/55">{stat.legenda}</p>
                   </div>
                 </Reveal>
               ))}
@@ -139,11 +139,11 @@ export default function Padroeiro() {
                 <div className="flex items-center justify-between gap-4">
                   <div className="flex items-center gap-2.5 text-goldlight">
                     <BookOpen className="h-4.5 w-4.5" strokeWidth={1.8} />
-                    <span className="text-[10px] font-bold tracking-[0.3em] uppercase">{ORACAO_SANTO_ANTONIO.titulo}</span>
+                    <span className="text-[13px] font-bold tracking-[0.3em] uppercase">{ORACAO_SANTO_ANTONIO.titulo}</span>
                   </div>
                   <button
                     onClick={compartilharOracao}
-                    className="flex items-center gap-2 rounded-full border border-cream/25 px-4 py-2 text-[10px] font-bold tracking-[0.2em] text-cream/70 uppercase transition-colors hover:border-gold hover:text-gold"
+                    className="flex items-center gap-2 rounded-full border border-cream/25 px-4 py-2 text-[13px] font-bold tracking-[0.2em] text-cream/70 uppercase transition-colors hover:border-gold hover:text-gold"
                   >
                     <Share2 className="h-3.5 w-3.5" /> Enviar
                   </button>
@@ -151,7 +151,7 @@ export default function Padroeiro() {
                 <p className="mt-5 font-display text-lg leading-relaxed text-cream/85 italic sm:text-xl">
                   “{ORACAO_SANTO_ANTONIO.texto}”
                 </p>
-                <p className="mt-4 text-xs font-bold tracking-[0.25em] text-goldlight uppercase">
+                <p className="mt-4 text-[13px] font-bold tracking-[0.25em] text-goldlight uppercase">
                   {ORACAO_SANTO_ANTONIO.final}
                 </p>
                 <Ornament className="mt-8" />

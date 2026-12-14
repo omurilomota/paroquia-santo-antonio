@@ -28,11 +28,11 @@ export default function Reflexao() {
             <Reveal delay={0.15}>
               <div className="mt-10 rounded-3xl border border-ink/10 bg-cream p-8 sm:p-10">
                 <div className="flex flex-wrap items-center gap-3">
-                  <span className="rounded-full bg-ink px-4 py-1.5 text-[10px] font-bold tracking-[0.2em] text-cream uppercase">
+                  <span className="rounded-full bg-ink px-4 py-1.5 text-[13px] font-bold tracking-[0.2em] text-cream uppercase">
                     {lit.tempo}
                   </span>
                   {lit.semana && (
-                    <span className="rounded-full border border-gold/50 px-4 py-1.5 text-[10px] font-bold tracking-[0.2em] text-gold uppercase">
+                    <span className="rounded-full border border-gold/50 px-4 py-1.5 text-[13px] font-bold tracking-[0.2em] text-gold uppercase">
                       {lit.semana}
                     </span>
                   )}
@@ -44,11 +44,11 @@ export default function Reflexao() {
                 <Ornament className="mt-8" />
                 <div className="mt-7 grid gap-4 sm:grid-cols-2">
                   <div className="rounded-2xl bg-parchment p-6">
-                    <p className="text-[10px] font-bold tracking-[0.25em] text-gold uppercase">Prática sugerida</p>
+                    <p className="text-[13px] font-bold tracking-[0.25em] text-gold uppercase">Prática sugerida</p>
                     <p className="mt-2 text-sm leading-relaxed text-cocoa">{reflexao.pratica}</p>
                   </div>
                   <div className="rounded-2xl bg-ink p-6 text-cream">
-                    <p className="text-[10px] font-bold tracking-[0.25em] text-goldlight uppercase">
+                    <p className="text-[13px] font-bold tracking-[0.25em] text-goldlight uppercase">
                       Ano litúrgico {lit.ano}
                     </p>
                     <p className="mt-2 text-sm leading-relaxed text-cream/70">
@@ -69,7 +69,7 @@ export default function Reflexao() {
                 <div className="relative p-8 sm:p-10">
                   <div className="flex items-center gap-2.5 text-goldlight">
                     <Tv className="h-4.5 w-4.5" strokeWidth={1.8} />
-                    <span className="text-[10px] font-bold tracking-[0.3em] uppercase">Transmissão ao vivo</span>
+                    <span className="text-[13px] font-bold tracking-[0.3em] uppercase">Transmissão ao vivo</span>
                   </div>
                   <h3 className="mt-4 font-display text-3xl leading-tight font-medium text-cream sm:text-4xl">
                     {TRANSMISSAO.titulo}
@@ -80,7 +80,7 @@ export default function Reflexao() {
                       href={TRANSMISSAO.instagram}
                       target="_blank"
                       rel="noreferrer"
-                      className="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-[10px] font-bold tracking-[0.2em] text-night uppercase transition-colors hover:bg-goldlight"
+                      className="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-[13px] font-bold tracking-[0.2em] text-night uppercase transition-colors hover:bg-goldlight"
                     >
                       <Radio className="h-3.5 w-3.5" /> Instagram
                     </a>
@@ -88,7 +88,7 @@ export default function Reflexao() {
                       href={TRANSMISSAO.facebook}
                       target="_blank"
                       rel="noreferrer"
-                      className="inline-flex items-center gap-2 rounded-full border border-cream/30 px-6 py-3 text-[10px] font-bold tracking-[0.2em] text-cream uppercase transition-colors hover:border-gold hover:text-gold"
+                      className="inline-flex items-center gap-2 rounded-full border border-cream/30 px-6 py-3 text-[13px] font-bold tracking-[0.2em] text-cream uppercase transition-colors hover:border-gold hover:text-gold"
                     >
                       Facebook
                     </a>
@@ -101,7 +101,7 @@ export default function Reflexao() {
               <div className="rounded-3xl border border-ink/10 bg-cream p-8">
                 <div className="flex items-center gap-3 text-gold">
                   <BookOpen className="h-5 w-5" strokeWidth={1.8} />
-                  <span className="text-[10px] font-bold tracking-[0.3em] uppercase">Para preparar a missa</span>
+                  <span className="text-[13px] font-bold tracking-[0.3em] uppercase">Para preparar a missa</span>
                 </div>
                 <ul className="mt-5 space-y-3.5">
                   {[

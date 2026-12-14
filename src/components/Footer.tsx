@@ -20,7 +20,7 @@ export default function Footer() {
               <CrossMark className="h-9 w-9 text-gold" />
               <div className="leading-tight">
                 <p className="font-display text-xl font-semibold text-cream">Santo Antônio do Vale</p>
-                <p className="text-[10px] font-bold tracking-[0.3em] text-gold uppercase">
+                <p className="text-[13px] font-bold tracking-[0.3em] text-gold uppercase">
                   Paróquia · Santa Clara do Vale/SP
                 </p>
               </div>
@@ -29,7 +29,7 @@ export default function Footer() {
               Comunidade de fé da {PARISH.diocese}, {PARISH.region}. Criada em{" "}
               {PARISH.criacao}, a serviço do povo santaclarense da cidade e do campo.
             </p>
-            <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs tracking-[0.2em] uppercase">
+            <div className="mt-6 flex flex-wrap items-center gap-x-4 gap-y-2 text-[13px] tracking-[0.2em] uppercase">
               <span className="flex items-center gap-2 text-cream/40">
                 <Diamond className="h-2 w-2 text-gold" /> Cidade Verde
               </span>
@@ -46,7 +46,7 @@ export default function Footer() {
                 href={PARISH.instagramUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-5 py-2.5 text-[10px] font-bold tracking-[0.18em] uppercase transition-colors hover:border-gold hover:text-gold"
+                className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-5 py-2.5 text-[13px] font-bold tracking-[0.18em] uppercase transition-colors hover:border-gold hover:text-gold"
               >
                 <AtSign className="h-3.5 w-3.5" /> {PARISH.instagram} · {PARISH.instagramSeguidores}
               </a>
@@ -54,7 +54,7 @@ export default function Footer() {
                 href={PARISH.facebookUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-5 py-2.5 text-[10px] font-bold tracking-[0.18em] uppercase transition-colors hover:border-gold hover:text-gold"
+                className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-5 py-2.5 text-[13px] font-bold tracking-[0.18em] uppercase transition-colors hover:border-gold hover:text-gold"
               >
                 <FbGlyph className="h-3.5 w-3.5" /> Facebook · {PARISH.facebookSeguidores}
               </a>
@@ -62,13 +62,13 @@ export default function Footer() {
                 href={PARISH.whatsapp}
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-5 py-2.5 text-[10px] font-bold tracking-[0.18em] uppercase transition-colors hover:border-gold hover:text-gold"
+                className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-5 py-2.5 text-[13px] font-bold tracking-[0.18em] uppercase transition-colors hover:border-gold hover:text-gold"
               >
                 <Phone className="h-3.5 w-3.5" /> WhatsApp {PARISH.phones[1]}
               </a>
               <a
                 href={`mailto:${PARISH.email}`}
-                className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-5 py-2.5 text-[10px] font-bold tracking-[0.18em] uppercase transition-colors hover:border-gold hover:text-gold"
+                className="inline-flex items-center gap-2 rounded-full border border-cream/20 px-5 py-2.5 text-[13px] font-bold tracking-[0.18em] uppercase transition-colors hover:border-gold hover:text-gold"
               >
                 <Mail className="h-3.5 w-3.5" /> {PARISH.email}
               </a>
@@ -76,7 +76,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="text-[11px] font-bold tracking-[0.3em] text-gold uppercase">Navegue</p>
+            <p className="text-[13px] font-bold tracking-[0.3em] text-gold uppercase">Navegue</p>
             <ul className="mt-5 grid grid-cols-2 gap-3 text-sm md:grid-cols-1">
               {NAV_LINKS.map((link) => (
                 <li key={link.href}>
@@ -89,7 +89,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="text-[11px] font-bold tracking-[0.3em] text-gold uppercase">
+            <p className="text-[13px] font-bold tracking-[0.3em] text-gold uppercase">
               Missas · Matriz
             </p>
             <ul className="mt-5 space-y-3 text-sm">
@@ -112,7 +112,7 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="flex flex-col items-center justify-between gap-6 py-8 text-xs tracking-wider sm:flex-row">
+        <div className="flex flex-col items-center justify-between gap-6 py-8 text-sm tracking-wider sm:flex-row">
           <p className="flex items-center gap-2">
             <MapPin className="h-3.5 w-3.5 text-gold" /> {PARISH.address} · {PARISH.addressExtra}
           </p>
@@ -124,12 +124,12 @@ export default function Footer() {
           </p>
         </div>
 
-        <div className="border-t border-cream/10 py-6 text-center text-[11px] leading-relaxed tracking-[0.2em] text-cream/35 uppercase">
+        <div className="border-t border-cream/10 py-6 text-center text-[13px] leading-relaxed tracking-[0.2em] text-cream/35 uppercase">
           © {new Date().getFullYear()} {PARISH.name} · {PARISH.diocese} · Comunicação: PASCOM
           <span className="mt-2 block text-cream/25">
             Site conceito de portfólio · paróquia, clero e contatos fictícios
           </span>
-          <span className="mt-1 block text-[10px] tracking-[0.16em] text-cream/20">
+          <span className="mt-1 block text-[13px] tracking-[0.16em] text-cream/20">
             <a
               href="https://wa.me/5518998133524"
               target="_blank"

@@ -23,10 +23,10 @@ export default function Eventos() {
             <Reveal key={evento.titulo} delay={(i % 4) * 0.07}>
               <article className="group flex h-full flex-col rounded-3xl border border-cream/12 bg-cream/[0.03] p-7 transition-all duration-500 hover:-translate-y-2 hover:border-gold/50 hover:bg-cream/[0.06]">
                 <div className="flex items-center justify-between gap-3">
-                  <span className="rounded-full border border-gold/40 px-3.5 py-1.5 text-[9px] font-bold tracking-[0.2em] text-goldlight uppercase">
+                  <span className="rounded-full border border-gold/40 px-3.5 py-1.5 text-[13px] font-bold tracking-[0.2em] text-goldlight uppercase">
                     {evento.periodo}
                   </span>
-                  <span className="text-[9px] font-bold tracking-[0.2em] text-cream/30 uppercase">{evento.tag}</span>
+                  <span className="text-[13px] font-bold tracking-[0.2em] text-cream/30 uppercase">{evento.tag}</span>
                 </div>
                 <h3 className="mt-5 font-display text-xl leading-snug font-medium text-balance sm:text-2xl">
                   {evento.titulo}
@@ -43,7 +43,7 @@ export default function Eventos() {
               <img src="/images/festa.jpg" alt="Festa da paróquia" className="absolute inset-0 h-full w-full object-cover" />
               <div className="absolute inset-0 bg-gradient-to-t from-night/95 via-night/45 to-transparent" />
               <div className="relative flex h-full flex-col justify-end p-8 sm:p-10">
-                <p className="text-[10px] font-bold tracking-[0.3em] text-goldlight uppercase">Confraternizações</p>
+                <p className="text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">Confraternizações</p>
                 <p className="mt-3 font-display text-2xl leading-snug text-cream italic sm:text-3xl">
                   A festa é o povo reunido: barraquinhas, almoços, leilões e a alegria de
                   quem constrói a paróquia junto.
@@ -65,7 +65,7 @@ export default function Eventos() {
                   href={PARISH.instagramUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="rounded-full bg-night px-6 py-3.5 text-[11px] font-bold tracking-[0.2em] text-cream uppercase transition-colors hover:bg-ink"
+                  className="rounded-full bg-night px-6 py-3.5 text-[13px] font-bold tracking-[0.2em] text-cream uppercase transition-colors hover:bg-ink"
                 >
                   Instagram · {PARISH.instagramSeguidores}
                 </a>
@@ -73,7 +73,7 @@ export default function Eventos() {
                   href={PARISH.facebookUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="rounded-full border border-night/30 px-6 py-3.5 text-[11px] font-bold tracking-[0.2em] uppercase transition-colors hover:bg-night hover:text-cream"
+                  className="rounded-full border border-night/30 px-6 py-3.5 text-[13px] font-bold tracking-[0.2em] uppercase transition-colors hover:bg-night hover:text-cream"
                 >
                   Facebook · {PARISH.facebookSeguidores}
                 </a>

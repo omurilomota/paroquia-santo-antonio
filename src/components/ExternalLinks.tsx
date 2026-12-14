@@ -132,7 +132,7 @@ export default function ExternalLinks() {
         >
           <div className="flex items-start justify-between gap-4">
             <div>
-              <p className="text-[10px] font-bold tracking-[0.25em] text-goldlight uppercase">
+              <p className="text-[13px] font-bold tracking-[0.25em] text-goldlight uppercase">
                 Link bloqueado por este navegador
               </p>
               <p className="mt-1.5 text-sm leading-relaxed text-cream/70">
@@ -154,13 +154,13 @@ export default function ExternalLinks() {
             readOnly
             value={url}
             onFocus={(e) => e.currentTarget.select()}
-            className="mt-4 w-full rounded-xl border border-cream/15 bg-cream/[0.06] px-4 py-2.5 text-xs text-cream/80 focus:border-gold focus:outline-none"
+            className="mt-4 w-full rounded-xl border border-cream/15 bg-cream/[0.06] px-4 py-2.5 text-sm text-cream/80 focus:border-gold focus:outline-none"
           />
 
           <div className="mt-3 flex flex-wrap gap-2">
             <button
               onClick={copiar}
-              className="inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-[10px] font-bold tracking-[0.15em] text-night uppercase hover:bg-goldlight"
+              className="inline-flex items-center gap-2 rounded-full bg-gold px-5 py-2.5 text-[13px] font-bold tracking-[0.15em] text-night uppercase hover:bg-goldlight"
             >
               {copiado ? <Check className="h-3.5 w-3.5" /> : <Copy className="h-3.5 w-3.5" />}
               {copiado ? "Copiado" : "Copiar link"}
@@ -170,7 +170,7 @@ export default function ExternalLinks() {
               target="_top"
               rel="noreferrer"
               onClick={(e) => e.stopPropagation()}
-              className="inline-flex items-center gap-2 rounded-full border border-cream/25 px-5 py-2.5 text-[10px] font-bold tracking-[0.15em] uppercase hover:border-gold hover:text-gold"
+              className="inline-flex items-center gap-2 rounded-full border border-cream/25 px-5 py-2.5 text-[13px] font-bold tracking-[0.15em] uppercase hover:border-gold hover:text-gold"
             >
               <ExternalLink className="h-3.5 w-3.5" /> Tentar abrir
             </a>

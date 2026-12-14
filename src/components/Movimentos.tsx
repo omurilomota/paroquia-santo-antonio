@@ -59,7 +59,7 @@ export default function Movimentos() {
                       target={canal === "telefone" || canal === "email" ? undefined : "_blank"}
                       rel="noreferrer"
                       title={CANAIS[canal].rotulo}
-                      className="inline-flex items-center gap-2 rounded-full border border-ink/15 bg-cream px-4 py-2 text-[10px] font-bold tracking-[0.12em] text-cocoa uppercase transition-all hover:-translate-y-0.5 hover:border-gold hover:text-gold"
+                      className="inline-flex items-center gap-2 rounded-full border border-ink/15 bg-cream px-4 py-2 text-[13px] font-bold tracking-[0.12em] text-cocoa uppercase transition-all hover:-translate-y-0.5 hover:border-gold hover:text-gold"
                     >
                       <Icon className="h-3.5 w-3.5" /> {CANAIS[canal].curto}
                     </a>
@@ -78,7 +78,7 @@ export default function Movimentos() {
                   <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-ink text-goldlight transition-colors duration-500 group-hover:bg-gold group-hover:text-night">
                     <GrupoIcon name={grupo.icon} className="h-6 w-6" />
                   </div>
-                  <span className="rounded-full bg-ink/5 px-3 py-1.5 text-[9px] font-bold tracking-[0.2em] text-cocoa uppercase">
+                  <span className="rounded-full bg-ink/5 px-3 py-1.5 text-[13px] font-bold tracking-[0.2em] text-cocoa uppercase">
                     {grupo.categoria}
                   </span>
                 </div>
@@ -88,7 +88,7 @@ export default function Movimentos() {
                 </h3>
                 <p className="mt-3 flex-1 text-sm leading-relaxed text-cocoa">{grupo.texto}</p>
                 <div className="mt-5 border-t border-ink/10 pt-4">
-                  <p className="text-[10px] font-bold tracking-[0.2em] text-gold uppercase">{grupo.encontro}</p>
+                  <p className="text-[13px] font-bold tracking-[0.2em] text-gold uppercase">{grupo.encontro}</p>
                   <div className="mt-3 flex flex-wrap gap-1.5">
                     {canaisDoGrupo(grupo.nome).map((canal) => {
                       const Icon = CANAL_ICONE[canal];
@@ -98,7 +98,7 @@ export default function Movimentos() {
                           href={linkCanal(canal, grupo.nome)}
                           target={canal === "telefone" || canal === "email" ? undefined : "_blank"}
                           rel="noreferrer"
-                          className="inline-flex items-center gap-1.5 rounded-full border border-ink/15 bg-parchment px-3 py-1.5 text-[9px] font-bold tracking-[0.12em] text-cocoa uppercase transition-all hover:-translate-y-0.5 hover:border-gold hover:bg-gold hover:text-night"
+                          className="inline-flex items-center gap-1.5 rounded-full border border-ink/15 bg-parchment px-3 py-1.5 text-[13px] font-bold tracking-[0.12em] text-cocoa uppercase transition-all hover:-translate-y-0.5 hover:border-gold hover:bg-gold hover:text-night"
                         >
                           <Icon className="h-3 w-3" /> {CANAIS[canal].curto}
                         </a>
@@ -122,15 +122,15 @@ export default function Movimentos() {
               <div className="absolute inset-0 bg-gradient-to-r from-night/92 via-night/70 to-night/25" />
               <div className="relative flex flex-col items-start gap-6 p-10 sm:p-12">
                 <div className="max-w-xl">
-                  <p className="text-[11px] font-bold tracking-[0.3em] text-goldlight uppercase">Quer servir?</p>
+                  <p className="text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">Quer servir?</p>
                   <p className="mt-3 font-display text-2xl leading-snug text-cream italic sm:text-3xl">
                     “Cada um recebeu um dom: coloquem-no a serviço uns dos outros.”
                   </p>
-                  <p className="mt-2 text-xs font-bold tracking-[0.25em] text-cream/50 uppercase">1 Pedro 4, 10</p>
+                  <p className="mt-2 text-[13px] font-bold tracking-[0.25em] text-cream/50 uppercase">1 Pedro 4, 10</p>
                 </div>
                 <a
                   href="#contato"
-                  className="rounded-full bg-gold px-8 py-4 text-xs font-bold tracking-[0.2em] text-night uppercase transition-colors duration-300 hover:bg-goldlight"
+                  className="rounded-full bg-gold px-8 py-4 text-[13px] font-bold tracking-[0.2em] text-night uppercase transition-colors duration-300 hover:bg-goldlight"
                 >
                   Fale com a secretaria
                 </a>
@@ -138,7 +138,7 @@ export default function Movimentos() {
             </div>
 
             <div className="flex flex-col justify-center rounded-3xl bg-ink p-10 text-cream">
-              <p className="text-[11px] font-bold tracking-[0.3em] text-goldlight uppercase">
+              <p className="text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">
                 Horários dos encontros
               </p>
               <p className="mt-4 text-sm leading-relaxed text-cream/65">

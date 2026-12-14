@@ -67,7 +67,7 @@ export default function DemoNotice() {
         >
           <X className="h-4 w-4" />
         </button>
-        <p className="text-[10px] font-bold tracking-[0.3em] text-goldlight uppercase">
+        <p className="text-[13px] font-bold tracking-[0.3em] text-goldlight uppercase">
           Demonstração
         </p>
         <h2 id="demo-title" className="mt-3 font-display text-3xl leading-tight font-medium">
@@ -85,7 +85,7 @@ export default function DemoNotice() {
         <button
           type="button"
           onClick={() => setOpen(false)}
-          className="mt-6 rounded-full bg-gold px-6 py-3 text-[11px] font-bold tracking-[0.2em] text-night uppercase transition-colors hover:bg-goldlight"
+          className="mt-6 rounded-full bg-gold px-6 py-3 text-[13px] font-bold tracking-[0.2em] text-night uppercase transition-colors hover:bg-goldlight"
         >
           Entendi
         </button>
